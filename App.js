@@ -1,6 +1,3 @@
-// Feito por
-//  Lucas Brulezzi dos Santos
-
 import React from "react";
 import { View, StyleSheet } from "react-native";
 import CartaoPerfil from "./components/CartaoPerfil";
